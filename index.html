@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURELIA | Premium Dining</title>
+    <meta name="description" content="Experience the finest culinary journey at Aurelia. Premium dining, exquisite flavors, and an unforgettable atmosphere.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AURELIA</a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservation">Reservation</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="fade-up">A Taste of Perfection</h1>
+                <p class="fade-up delay-1">Indulge in an unforgettable culinary experience.</p>
+                <div class="fade-up delay-2">
+                    <a href="#reservation" class="btn btn-primary">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container about-grid">
+                <div class="about-text slide-right">
+                    <h2>The Art of Fine Dining</h2>
+                    <p>At Aurelia, we believe dining is more than just a meal—it's an experience. We meticulously source the finest ingredients from local artisans to craft dishes that are both innovative and deeply rooted in tradition.</p>
+                    <p>Our Michelin-starred chef brings a modern flair to classic techniques, presenting each plate as a masterpiece. Step into our elegant, darkly adorned dining room, where every detail has been designed for your comfort and aesthetic pleasure.</p>
+                </div>
+                <div class="about-image slide-left">
+                    <img src="assets/steak_dish.png" alt="Signature Wagyu Steak">
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu" id="menu">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2>Our Signature Menu</h2>
+                    <p>A curated selection of our finest creations</p>
+                </div>
+                
+                <div class="menu-grid">
+                    <!-- Starter -->
+                    <div class="menu-item fade-up text-center">
+                        <div class="menu-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&q=80&w=800" alt="Scallop Crudo">
+                        </div>
+                        <h3>Scallop Crudo</h3>
+                        <p class="menu-desc">Hokkaido scallops, finger lime, white soy, nasturtium oil.</p>
+                        <span class="price">$32</span>
+                    </div>
+                    <!-- Main -->
+                    <div class="menu-item fade-up delay-1 text-center">
+                        <div class="menu-img-wrapper">
+                            <img src="assets/steak_dish.png" alt="A5 Wagyu">
+                        </div>
+                        <h3>A5 Wagyu Striploin</h3>
+                        <p class="menu-desc">Charcoal grilled, smoked potato purée, black truffle jus.</p>
+                        <span class="price">$145</span>
+                    </div>
+                    <!-- Dessert -->
+                    <div class="menu-item fade-up delay-2 text-center">
+                        <div class="menu-img-wrapper">
+                            <img src="assets/dessert_dish.png" alt="Gold Leaf Chocolate">
+                        </div>
+                        <h3>Valrhona Dark Chocolate</h3>
+                        <p class="menu-desc">70% grand cru, edible gold leaf, hazelnut praline, sea salt.</p>
+                        <span class="price">$28</span>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-xl fade-up">
+                    <a href="#" class="btn btn-outline">View Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2>Guest Experiences</h2>
+                    <p>What our patrons say about Aurelia</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card fade-up">
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"An absolute triumph of culinary art. The Wagyu was cooked to perfection, and the ambiance is unmatched in the city. A dining experience I will never forget."</p>
+                        <p class="author">- James L.</p>
+                    </div>
+                    <div class="testimonial-card fade-up delay-1">
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Every bite was a revelation. Aurelia doesn't just serve food; they curate memories. The service was impeccable, making us feel like royalty from start to finish."</p>
+                        <p class="author">- Sarah M.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="reservation" id="reservation">
+            <div class="container reservation-grid">
+                <div class="reservation-info slide-right">
+                    <h2>Reserve Your Table</h2>
+                    <p>Join us for an evening of exceptional food and impeccable service. Reservations are highly recommended as seating is limited.</p>
+                    <div class="contact-details mt-l">
+                        <p><strong>Opening Hours:</strong><br>Tuesday - Sunday: 5:30 PM - 11:00 PM</p>
+                        <p class="mt-s"><strong>Dress Code:</strong><br>Smart Elegant</p>
+                    </div>
+                </div>
+                <div class="reservation-form-container slide-left">
+                    <form id="reservationForm" class="reservation-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                            <span class="error-msg">Please enter your full name.</span>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                <span class="error-msg">Please enter a valid email.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 000-0000">
+                                <span class="error-msg">Please enter your phone number.</span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                                <span class="error-msg">Please select a valid future date.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <select id="time" name="time" required>
+                                    <option value="" disabled selected>Select time...</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                </select>
+                                <span class="error-msg">Please select a time.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="1">1 Person</option>
+                                    <option value="2" selected>2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6 People</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Special Requests</label>
+                            <textarea id="notes" name="notes" rows="3" placeholder="Dietary requirements, special occasions..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 mt-m" id="submitReservationBtn">Proceed to Deposit ($50)</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section class="newsletter" id="newsletter">
+            <div class="container newsletter-inner text-center">
+                <div class="newsletter-text fade-up">
+                    <h2>Join Our Culinary Journey</h2>
+                    <p>Subscribe to our newsletter for exclusive tasting menus, event invitations, and seasonal updates.</p>
+                </div>
+                <form class="newsletter-form fade-up delay-1" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer / Contact -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">AURELIA</a>
+                <p class="mt-s">Elevating culinary arts to new heights.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#about">About Us</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#reservation">Reservations</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>123 Culinary Avenue, NY 10001</p>
+                <p>+1 (555) 123-4567</p>
+                <p>reservations@aurelia.com</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Aurelia Dining. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-header">
+                <h3>Secure Payment</h3>
+                <p>A $50 deposit is required to secure your reservation.</p>
+            </div>
+            <div class="modal-body">
+                <form id="paymentForm" novalidate>
+                    <div class="form-group">
+                        <label for="cardName">Name on Card</label>
+                        <input type="text" id="cardName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="cardNumber">Card Number</label>
+                        <div class="card-input-wrapper">
+                            <input type="text" id="cardNumber" maxlength="19" required placeholder="0000 0000 0000 0000">
+                            <span class="card-icon">💳</span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiry">Expiry Date</label>
+                            <input type="text" id="expiry" maxlength="5" required placeholder="MM/YY">
+                        </div>
+                        <div class="form-group">
+                            <label for="cvc">CVC</label>
+                            <input type="text" id="cvc" maxlength="3" required placeholder="123">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 mt-m" id="payBtn">
+                        <span class="btn-text">Pay $50.00</span>
+                        <span class="loader hidden"></span>
+                    </button>
+                    <p class="secure-text">🔒 Secured by simulated payment processing</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal text-center success-modal">
+            <div class="success-icon">✓</div>
+            <h3>Reservation Confirmed!</h3>
+            <p>Thank you for choosing Aurelia.</p>
+            <p class="mt-s" id="successDetails">We've reserved a table for 2 on October 12th at 7:30 PM. Your deposit has been successfully processed.</p>
+            <button class="btn btn-primary mt-l" id="closeSuccessBtn">Return to Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
